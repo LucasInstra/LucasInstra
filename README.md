@@ -3,11 +3,6 @@
 <h1>Lucas</h1>
 
 <p>
-  <strong>Software engineer intern at Instramed</strong> · Florianópolis, Brazil<br />
-  I build desktop apps and developer tools for fun — turning ideas into small, local-first things you can open and use.
-</p>
-
-<p>
   <a href="https://www.linkedin.com/in/lucasrengel/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-lucasrengel-161b22?style=flat&labelColor=161b22&logo=linkedin&logoColor=c9d1d9"></a>
   <a href="https://github.com/lucasrengel"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-@lucasrengel-161b22?style=flat&labelColor=161b22&logo=github&logoColor=c9d1d9"></a>
   <a href="mailto:lucaslangel@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-lucaslangel@hotmail.com-161b22?style=flat&labelColor=161b22&logo=maildotru&logoColor=c9d1d9"></a>
