@@ -8,9 +8,9 @@
 </p>
 
 <p>
-  <a href="https://www.linkedin.com/in/lucasrengel/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-lucasrengel-161b22?style=flat&logo=linkedin&logoColor=c9d1d9"></a>
-  <a href="https://github.com/lucasrengel"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-@lucasrengel-161b22?style=flat&logo=github&logoColor=c9d1d9"></a>
-  <a href="mailto:lucaslangel@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-lucaslangel@hotmail.com-161b22?style=flat&logo=maildotru&logoColor=c9d1d9"></a>
+  <a href="https://www.linkedin.com/in/lucasrengel/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-lucasrengel-161b22?style=flat&labelColor=161b22&logo=linkedin&logoColor=c9d1d9"></a>
+  <a href="https://github.com/lucasrengel"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-@lucasrengel-161b22?style=flat&labelColor=161b22&logo=github&logoColor=c9d1d9"></a>
+  <a href="mailto:lucaslangel@hotmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-lucaslangel@hotmail.com-161b22?style=flat&labelColor=161b22&logo=maildotru&logoColor=c9d1d9"></a>
 </p>
 
 </div>
@@ -19,64 +19,24 @@
 
 ## Featured
 
-### bubo
-
-<div align="center">
-  <p>
-    <a href="https://github.com/LucasInstra/bubo">
-      <img src="assets/bubo-greeting.png" width="320" alt="bubo popup" />
-    </a>
-  </p>
-
-  <p>
-    <strong>A tiny English tutor that lives in a floating window on your desktop.</strong><br />
-    Chat in English, get live corrections, and turn your mistakes into spaced-repetition practice.
-  </p>
-
-  <p>
-    <img alt="Tauri" src="https://img.shields.io/badge/Tauri-2-161b22?style=flat&logo=tauri&logoColor=24C8DB">
-    <img alt="React" src="https://img.shields.io/badge/React-18-161b22?style=flat&logo=react&logoColor=61DAFB">
-    <img alt="Rust" src="https://img.shields.io/badge/Rust-stable-161b22?style=flat&logo=rust&logoColor=dea584">
-    <img alt="Windows" src="https://img.shields.io/badge/Windows-desktop-161b22?style=flat&logo=windows&logoColor=0078D6">
-  </p>
-
-  <p>
-    <a href="https://lucasinstra.github.io/bubo/">Website</a> ·
-    <a href="https://github.com/LucasInstra/bubo/releases">Download</a> ·
-    <a href="https://github.com/LucasInstra/bubo">Source</a>
-  </p>
-</div>
-
-### trove
-
-<div align="center">
-  <p>
-    <a href="https://github.com/LucasInstra/trove">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="assets/trove-overview-dark.png" />
-        <img src="assets/trove-overview-light.png" width="640" alt="trove overview screen" />
-      </picture>
-    </a>
-  </p>
-
-  <p>
-    <strong>A personal finance app that runs on your computer, with no account and no server.</strong><br />
-    Import the OFX file your bank already gives you and keep everything in one local file.
-  </p>
-
-  <p>
-    <img alt="Tauri" src="https://img.shields.io/badge/Tauri-2-161b22?style=flat&logo=tauri&logoColor=24C8DB">
-    <img alt="React" src="https://img.shields.io/badge/React-19-161b22?style=flat&logo=react&logoColor=61DAFB">
-    <img alt="Rust" src="https://img.shields.io/badge/Rust-stable-161b22?style=flat&logo=rust&logoColor=dea584">
-    <img alt="Windows" src="https://img.shields.io/badge/Windows-desktop-161b22?style=flat&logo=windows&logoColor=0078D6">
-  </p>
-
-  <p>
-    <a href="https://lucasinstra.github.io/trove/en/">Website</a> ·
-    <a href="https://lucasinstra.github.io/trove/en/download/">Download</a> ·
-    <a href="https://github.com/LucasInstra/trove">Source</a>
-  </p>
-</div>
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <p><strong>bubo</strong></p>
+      <p><a href="https://github.com/LucasInstra/bubo"><img src="assets/bubo-greeting.png" height="180" alt="bubo popup" /></a></p>
+      <p>Floating English tutor with live corrections and spaced-repetition practice.</p>
+      <p><sub>Tauri 2 · React 18 · Rust · Windows</sub></p>
+      <p><a href="https://lucasinstra.github.io/bubo/">Website</a> · <a href="https://github.com/LucasInstra/bubo/releases">Download</a> · <a href="https://github.com/LucasInstra/bubo">Source</a></p>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <p><strong>trove</strong></p>
+      <p><a href="https://github.com/LucasInstra/trove"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/trove-overview-dark.png" /><img src="assets/trove-overview-light.png" height="180" alt="trove overview screen" /></picture></a></p>
+      <p>Local-first personal finance app — import OFX statements, no account, no server.</p>
+      <p><sub>Tauri 2 · React 19 · Rust · Windows</sub></p>
+      <p><a href="https://lucasinstra.github.io/trove/en/">Website</a> · <a href="https://lucasinstra.github.io/trove/en/download/">Download</a> · <a href="https://github.com/LucasInstra/trove">Source</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
