@@ -1,6 +1,5 @@
 <div align="center">
 
-<h1>Lucas</h1>
 
 <p>
   <a href="https://www.linkedin.com/in/lucasrengel/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-lucasrengel-161b22?style=flat&labelColor=161b22&logo=linkedin&logoColor=c9d1d9"></a>
@@ -9,8 +8,6 @@
 </p>
 
 </div>
-
----
 
 ## Featured
 
